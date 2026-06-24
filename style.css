@@ -1,0 +1,9 @@
+.container{
+    text-align: center;
+    margin-top: 90px;
+}
+#color-box #change-color-btn{
+    background-color: red;
+    height: 10vh;
+    width: 20vw;
+}   
